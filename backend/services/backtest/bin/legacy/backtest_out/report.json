@@ -1,6 +1,6 @@
 {
   "strategy": "strategy2_ema_cross",
-  "generated_at": "2026-10-27T01:40:30.262950+00:00",
+  "generated_at": "2026-10-28T02:24:05.064194+00:00",
   "dataset": {
     "source": "./data/binance/um/BTCUSDT/1m/merged/BTCUSDT-1m.parquet",
     "bars": 118320,
@@ -93,7 +93,7 @@
     "close_on_ema_slow_touch_exit_pct": 25.0,
     "entry_partial_enabled": true,
     "entry_partial_pct": 50.0,
-    "entry_confirm_mode": "bars",
+    "entry_confirm_mode": "pullback_retest",
     "entry_confirm_bars": 2,
     "entry_confirm_close_in_dir": true,
     "entry_confirm_retest_tol_pct": 0.1,
@@ -130,128 +130,128 @@
   },
   "metrics": {
     "initial_capital": 10000.0,
-    "final_equity": 64298.046253050525,
-    "net_pnl": 54298.04625305053,
-    "return_pct": 542.9804625305052,
-    "max_drawdown_pct": -8.211474778167727,
-    "max_dd_peak_equity": 31589.96505902785,
-    "max_dd_trough_equity": 28995.96304577378,
-    "max_dd_peak_vs_capital_pct": 215.89965059027853,
-    "max_dd_trough_vs_capital_pct": 189.95963045773777,
+    "final_equity": 64183.586552674846,
+    "net_pnl": 54183.58655267481,
+    "return_pct": 541.8358655267484,
+    "max_drawdown_pct": -8.840883265832044,
+    "max_dd_peak_equity": 30934.4660444659,
+    "max_dd_trough_equity": 28199.58601256622,
+    "max_dd_peak_vs_capital_pct": 209.34466044465898,
+    "max_dd_trough_vs_capital_pct": 181.9958601256622,
     "min_equity": 9991.31630814838,
     "min_equity_vs_capital_pct": -0.08683691851619768,
-    "return_over_maxdd": 66.12459724946795,
-    "sharpe_daily_365": 2.3237492541829545,
-    "sortino_daily_365": 5.153115855157281,
-    "legs": 680,
-    "positions": 389,
-    "wins": 216,
-    "losses": 173,
-    "win_rate_pct": 55.52699228791774,
-    "profit_factor": 2.5787439542038166,
-    "avg_pnl": 139.58366646028415,
-    "expectancy_r": 0.5067232760207961,
+    "return_over_maxdd": 61.28752628380672,
+    "sharpe_daily_365": 2.2821980154681096,
+    "sortino_daily_365": 4.917892728879048,
+    "legs": 697,
+    "positions": 393,
+    "wins": 222,
+    "losses": 171,
+    "win_rate_pct": 56.48854961832062,
+    "profit_factor": 2.4679330543200595,
+    "avg_pnl": 137.8717215080784,
+    "expectancy_r": 0.5045006294131319,
     "max_consecutive_losses": 5
   },
   "by_side": {
     "LONG": {
-      "positions": 212,
-      "wins": 114,
-      "losses": 98,
-      "win_rate_pct": 53.77358490566038,
-      "profit_factor": 3.052812030878181,
-      "net_pnl": 38690.006895384155,
-      "avg_pnl": 182.50003252539696,
-      "expectancy_r": 0.6440739657115753,
+      "positions": 213,
+      "wins": 116,
+      "losses": 97,
+      "win_rate_pct": 54.460093896713616,
+      "profit_factor": 2.852257654158893,
+      "net_pnl": 37736.657739628514,
+      "avg_pnl": 177.1674072283029,
+      "expectancy_r": 0.6273366624115413,
       "max_consecutive_losses": 5
     },
     "SHORT": {
-      "positions": 177,
-      "wins": 102,
-      "losses": 75,
-      "win_rate_pct": 57.6271186440678,
-      "profit_factor": 2.0039989195059826,
-      "net_pnl": 15608.03935766637,
-      "avg_pnl": 88.18101332014898,
-      "expectancy_r": 0.34221284543071034,
-      "max_consecutive_losses": 7
+      "positions": 180,
+      "wins": 106,
+      "losses": 74,
+      "win_rate_pct": 58.88888888888889,
+      "profit_factor": 1.9944840349630963,
+      "net_pnl": 16446.92881304629,
+      "avg_pnl": 91.37182673914604,
+      "expectancy_r": 0.35914465703168097,
+      "max_consecutive_losses": 6
     }
   },
   "exit_reasons": {
     "PARTIAL_TP2_1.75R": {
-      "legs": 97,
-      "positions": 97,
-      "pnl_net": 8121.041246595273
+      "legs": 104,
+      "positions": 104,
+      "pnl_net": 8619.106863584379
     },
     "PARTIAL_TP_1R": {
-      "legs": 194,
-      "positions": 194,
-      "pnl_net": 27881.81749627041
+      "legs": 200,
+      "positions": 200,
+      "pnl_net": 29199.543999364378
     },
     "BREAKEVEN": {
-      "legs": 138,
-      "positions": 138,
-      "pnl_net": -278.7479600585976
-    },
-    "CANDLE_SIGNED_BULL": {
-      "legs": 4,
-      "positions": 4,
-      "pnl_net": -846.8016306939967
+      "legs": 142,
+      "positions": 142,
+      "pnl_net": -268.47522640241453
     },
     "STOP_LOSS_1.00%": {
-      "legs": 123,
-      "positions": 123,
-      "pnl_net": -28200.26272587774
+      "legs": 121,
+      "positions": 121,
+      "pnl_net": -29734.328394716085
     },
     "ADX_1440M_REVERSAL": {
       "legs": 69,
       "positions": 69,
-      "pnl_net": 27454.26426467269
+      "pnl_net": 27606.665745219096
     },
     "EMA55_REPEATED_TOUCH_WEAKNESS": {
-      "legs": 7,
-      "positions": 7,
-      "pnl_net": -1199.3254528130822
+      "legs": 8,
+      "positions": 8,
+      "pnl_net": -1494.792550357948
     },
     "EMA_CROSS_EXIT": {
-      "legs": 12,
-      "positions": 12,
-      "pnl_net": 17050.1837072911
+      "legs": 14,
+      "positions": 14,
+      "pnl_net": 17525.74377126497
     },
     "EMA_WEAKENING_4H_1D_EMA21/55": {
       "legs": 14,
       "positions": 14,
-      "pnl_net": 1568.6932600570526
+      "pnl_net": 1589.4782606738513
     },
     "CANDLE_PATTERN_BULL": {
       "legs": 8,
       "positions": 8,
-      "pnl_net": -1171.1027859785968
+      "pnl_net": -1629.3272766079722
     },
     "RSI_DIVERGENCE_BEAR": {
       "legs": 5,
       "positions": 5,
-      "pnl_net": 3605.8527524457963
+      "pnl_net": 3552.108330828634
     },
     "RSI_DIVERGENCE_BULL": {
       "legs": 4,
       "positions": 4,
-      "pnl_net": 2030.4170264307759
+      "pnl_net": 2006.2486405174884
     },
     "CANDLE_SIGNED_BEAR": {
       "legs": 3,
       "positions": 3,
-      "pnl_net": -940.4003533429664
+      "pnl_net": -932.556511888095
     },
     "CANDLE_PATTERN_BEAR": {
-      "legs": 1,
-      "positions": 1,
-      "pnl_net": -247.01327888954947
+      "legs": 2,
+      "positions": 2,
+      "pnl_net": -455.21833768199144
+    },
+    "CANDLE_SIGNED_BULL": {
+      "legs": 2,
+      "positions": 2,
+      "pnl_net": -872.3722200430359
     },
     "EMA55_REPEATED_TOUCH_WEAKNESS_SHORT": {
       "legs": 1,
       "positions": 1,
-      "pnl_net": -530.5693130580453
+      "pnl_net": -528.2385410804546
     }
   }
 }

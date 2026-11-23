@@ -159,10 +159,13 @@ class Config:
 
     # --- Entrada parcial + confirmación (scale-in) --------------------------
     # Abre `entry_partial_pct` % de la posición en la señal y añade el resto
-    # cuando se cumpla `entry_confirm_mode`. Activado por defecto (50%/50%).
+    # cuando se cumpla `entry_confirm_mode`. Activado por defecto (50%/50%);
+    # `pullback_retest` confirma con una vela direccional que cierra más allá
+    # de EMA slow; patrones TA-Lib también pueden confirmar. En la implementación
+    # actual no siempre exige un toque real a la EMA.
     entry_partial_enabled: bool = True
     entry_partial_pct: float = 50.0        # % inicial (0 < pct < 100)
-    entry_confirm_mode: str = "bars"       # "bars" | "close_above_ema" | "pullback_retest"
+    entry_confirm_mode: str = "pullback_retest"  # "bars" | "close_above_ema" | "pullback_retest"
     entry_confirm_bars: int = 2            # Nº de velas tras entrada parcial
     entry_confirm_close_in_dir: bool = True  # Exige cierre a favor para barras y patrones
     entry_confirm_retest_tol_pct: float = 0.10  # Tolerancia % para pullback_retest

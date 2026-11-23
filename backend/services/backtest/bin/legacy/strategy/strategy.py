@@ -1629,7 +1629,7 @@ def parse_args():
                    help="%% de la posición a entrar en la primera fase (default 50).")
     p.add_argument("--entry-confirm-mode", choices=("bars", "close_above_ema", "pullback_retest"),
                    default=d.entry_confirm_mode,
-                   help="Modo de confirmación para añadir el resto (default 'bars').")
+                   help="Modo de confirmación para añadir el resto (default 'pullback_retest').")
     p.add_argument("--entry-confirm-bars", type=int, default=d.entry_confirm_bars,
                    help="Velas tras entrada parcial antes de confirmar (modo 'bars', default 2).")
     p.add_argument("--entry-confirm-close-in-dir", action=argparse.BooleanOptionalAction,
